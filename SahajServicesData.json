@@ -1,0 +1,158 @@
+[
+    {
+        "category": "Banking Services",
+        "description": "Provide secure and reliable banking services to rural customers through your Sahaj center. From CMS to credit cards, help customers access essential financial products.",
+        "link": "/web/guest/cms-service-page",
+        "image": "https://retail.sahaj.co.in/documents/101808871/103108490/Rural+2.jpg/fbf19cf3-68d2-398b-63ae-164ea8afff8d?t=1685699245403",
+        "services": [
+            {
+                "title": "CMS",
+                "description": "Cash Management Services for customers.",
+                "buttonUrl": "/web/guest/cms-service-page",
+                "image": "https://retail.sahaj.co.in/documents/101808871/102835059/cms.png"
+            },
+            {
+                "title": "Banking Correspondent- PSU",
+                "description": "Offer PSU bank correspondent services to customers.",
+                "buttonUrl": "/web/guest/banking-correspondent-psu-service-page",
+                "image": "https://retail.sahaj.co.in/documents/101808871/102835059/banking.png"
+            },
+            {
+                "title": "Business Facilitator Services",
+                "description": "Support rural customers with business facilitator services.",
+                "buttonUrl": "/web/guest/business-facilitator-service-page",
+                "image": "https://retail.sahaj.co.in/documents/101808871/102835059/business-facilitator.png"
+            },
+            {
+                "title": "Loan",
+                "description": "Help customers apply for loans easily.",
+                "buttonUrl": "/web/guest/loan-service-page",
+                "image": "https://retail.sahaj.co.in/documents/101808871/102835059/loan.png"
+            },
+            {
+                "title": "Credit Card",
+                "description": "Assist customers in applying for credit cards.",
+                "buttonUrl": "/web/guest/credit-card-service-page",
+                "image": "https://retail.sahaj.co.in/documents/101808871/102835059/credit-card.png"
+            }
+        ]
+    },
+    {
+        "category": "Payment Services",
+        "description": "Enable your customers to recharge and pay their bills conveniently through Sahaj Payment Services.",
+        "link": "/web/retail/bbps1",
+        "image": "https://retail.sahaj.co.in/documents/101808871/103108490/Rural+3.jpg/4a510a8f-e096-cb47-eb4c-8cbf1609f715?t=1685699245125",
+        "services": [
+            {
+                "title": "BBPS",
+                "description": "Offer utility bill payment services and ensure regular monthly income.",
+                "buttonUrl": "/web/retail/bbps1",
+                "image": "https://retail.sahaj.co.in/documents/101808871/102835059/bill-payment.png"
+            },
+            {
+                "title": "LIC Premium Collection",
+                "description": "Help customers pay their LIC premiums easily and earn recurring income.",
+                "buttonUrl": "/web/retail/lic",
+                "image": "https://retail.sahaj.co.in/documents/101808871/102835059/lic.png"
+            },
+            {
+                "title": "Mobile/DTH Recharge",
+                "description": "Recharge mobiles, DTH, and data cards instantly for customers.",
+                "buttonUrl": "/web/retail/mobile-dth-recharge",
+                "image": "https://retail.sahaj.co.in/documents/101808871/102835059/mobile-recharge.png"
+            }
+        ]
+    },
+    {
+        "category": "Tour and Travels Services",
+        "description": "Book trains, flights, and buses for your customers easily with Sahaj Tour & Travels.",
+        "link": "/web/retail/irctc",
+        "image": "https://retail.sahaj.co.in/documents/101808871/103108490/home-service-4.jpg/83a827a8-596b-d672-cc52-463c08fbc2f1?t=1684480985685",
+        "services": [
+            {
+                "title": "Trains",
+                "description": "Book train tickets via IRCTC integration.",
+                "buttonUrl": "/web/retail/irctc",
+                "image": "https://retail.sahaj.co.in/documents/101808871/102835059/train.png"
+            },
+            {
+                "title": "Flights",
+                "description": "Book domestic and international flight tickets.",
+                "buttonUrl": "/web/retail/airline2",
+                "image": "https://retail.sahaj.co.in/documents/101808871/102835059/flight.png"
+            },
+            {
+                "title": "Bus",
+                "description": "Provide bus ticket booking services.",
+                "buttonUrl": "/web/retail/bus",
+                "image": "https://retail.sahaj.co.in/documents/101808871/102835059/bus.png"
+            }
+        ]
+    },
+    {
+        "category": "Insurance Services",
+        "description": "Empower rural customers with secure insurance services including life and health coverage.",
+        "link": "/web/retail/insurance",
+        "image": "https://retail.sahaj.co.in/documents/101808871/103108490/home-service-2.jpg/12f892e4-6e24-1f02-845c-4a517769bf27?t=1684480985440",
+        "services": [
+            {
+                "title": "Life Insurance",
+                "description": "Offer customers life insurance options from leading providers.",
+                "buttonUrl": "/web/retail/life-insurance",
+                "image": "https://retail.sahaj.co.in/documents/101808871/102835059/life-insurance.png"
+            },
+            {
+                "title": "Health Insurance",
+                "description": "Provide affordable health insurance policies.",
+                "buttonUrl": "/web/retail/health-insurance",
+                "image": "https://retail.sahaj.co.in/documents/101808871/102835059/health-insurance.png"
+            }
+        ]
+    },
+    {
+        "category": "Education Services",
+        "description": "Help students in rural areas access educational resources and career opportunities.",
+        "link": "/web/retail/education",
+        "image": "https://retail.sahaj.co.in/documents/101808871/103108490/education.jpg/f1f2d65c-cce0-dae2-f85e-4f5437dc86d9?t=1684480985565",
+        "services": [
+            {
+                "title": "Online Courses",
+                "description": "Provide online learning opportunities for students.",
+                "buttonUrl": "/web/retail/online-courses",
+                "image": "https://retail.sahaj.co.in/documents/101808871/102835059/online-courses.png"
+            },
+            {
+                "title": "Skill Development",
+                "description": "Offer skill training programs for youth and adults.",
+                "buttonUrl": "/web/retail/skill-development",
+                "image": "https://retail.sahaj.co.in/documents/101808871/102835059/skill-development.png"
+            }
+        ]
+    },
+    {
+        "category": "E-Governance Services",
+        "description": "Bring government services closer to citizens through Sahaj e-Governance solutions.",
+        "link": "/web/retail/e-governance",
+        "image": "https://retail.sahaj.co.in/documents/101808871/103108490/egov.jpg/dc19e53d-2bc4-4b62-9f3f-5d1a9fd6ac5d?t=1684480985233",
+        "services": [
+            {
+                "title": "PAN Card",
+                "description": "Help citizens apply for new PAN cards or corrections.",
+                "buttonUrl": "/web/retail/pan",
+                "image": "https://retail.sahaj.co.in/documents/101808871/102835059/pan.png"
+            },
+            {
+                "title": "Aadhar Services",
+                "description": "Assist customers with Aadhaar updates and linking.",
+                "buttonUrl": "/web/retail/aadhar",
+                "image": "https://retail.sahaj.co.in/documents/101808871/102835059/aadhar.png"
+            },
+            {
+                "title": "Voter ID",
+                "description": "Provide services for voter ID registration and corrections.",
+                "buttonUrl": "/web/retail/voter",
+                "image": "https://retail.sahaj.co.in/documents/101808871/102835059/voter.png"
+            }
+        ]
+    }
+]
